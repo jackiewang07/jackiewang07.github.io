@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jackie Wang, Electrical Engineer, Robotics</title>
 <meta name="claude:search" content="Personal portfolio page of an electrical and embedded systems engineer. A large serif introduction and profile card sit at the top, followed by robotics and PCB projects with lab photos, schematics, board layouts, control equations, test results and videos. Warm white, editorial look.">
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link href="katex/katex.css" rel="stylesheet">
 <style>
 :root{color-scheme:light;--paper:#fcfbf9;--ink:#1b1d1f;--muted:#5f6265;--line:#e3e0da;--navy:#1f3347;--soft:#f0eee9;--serif:'Source Serif 4',Georgia,serif}
@@ -15,42 +15,32 @@ body{background:var(--paper);color:var(--ink);font:16px/1.65 Inter,Arial,sans-se
 a{color:inherit;text-decoration:underline;text-decoration-color:#b9bdc0;text-decoration-thickness:1px;text-underline-offset:5px}
 a:hover{text-decoration-color:currentColor}
 a:focus-visible,button:focus-visible,.track:focus-visible{outline:2px solid var(--navy);outline-offset:3px}
-h1,h2,h3{font-family:var(--serif);font-weight:400;text-wrap:balance}
+h1,h2,h3{font-family:var(--serif);font-weight:600;text-wrap:balance}
 p{text-wrap:pretty}ul{list-style:none}
 .wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,48px)}
 
-nav{display:flex;flex-wrap:wrap;gap:0 28px;padding:20px 0;font-size:15px}
-nav a{text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline}
-nav a:first-child{margin-right:auto;font-weight:600}
-
-/* introduction + profile card */
-.top{display:grid;grid-template-columns:minmax(0,1fr) 272px;gap:48px clamp(48px,8vw,112px);padding:clamp(40px,6vw,80px) 0 clamp(48px,6vw,76px)}
-.top h1{font-size:clamp(34px,4.5vw,56px);line-height:1.12;letter-spacing:-.022em}
-.top .bio p{font-size:17px;color:var(--muted);max-width:62ch}.top .bio p+p{margin-top:14px}.top .bio .role{font:400 clamp(21px,2.200vw,26px)/1.35 var(--serif);color:var(--ink);margin-top:12px}.top .bio .role+p{margin-top:28px}
-.photo{width:184px;height:184px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;overflow:hidden;margin-bottom:22px;font:400 42px var(--serif);letter-spacing:-.02em}
-.photo img{width:100%;height:100%;object-fit:cover}
-.card h2{font-size:23px;line-height:1.25;letter-spacing:-.01em}
-.card p{font-size:14.5px;color:var(--muted);line-height:1.6}
-.card ul{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-size:14.5px;display:grid;gap:8px}
-
-.figures{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 32px;border-top:1px solid var(--ink);padding-top:22px}
-.figures dt{font:400 clamp(30px,3.4vw,42px)/1.1 var(--serif);letter-spacing:-.025em;white-space:nowrap}
-.figures dd{font-size:14.5px;color:var(--muted);line-height:1.45;margin-top:6px}
-.figures div{display:flex;flex-direction:column}
+/* about + profile column */
+.top{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:48px clamp(48px,10vw,152px);padding:56px 0 0}
+.bio h2{font-size:27px;line-height:1.3;margin-bottom:22px}.bio p{max-width:68ch}.bio p+p{margin-top:14px}
+.photo{display:block;width:120px;height:120px;border-radius:50%;object-fit:cover;border:1px solid var(--line);margin-bottom:18px}
+.card{font-size:14.5px}.card h1{font-size:21px;line-height:1.35}.card p{font-size:15px}
+.card ul{list-style:none;display:grid;gap:7px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}.card ul a{text-decoration:none}.card ul a:hover{text-decoration:underline}
+.card .facts{color:var(--muted);border:0;margin-top:14px;padding:0}.facts li{display:grid;grid-template-columns:18px minmax(0,1fr);gap:10px;align-items:start}.facts svg{width:17px;height:17px;margin-top:4px;fill:none;stroke:currentColor;stroke-width:1.400;stroke-linejoin:round;stroke-linecap:round}
+.card nav{display:grid;justify-items:start;margin-top:18px;padding-top:12px;border-top:1px solid var(--line)}.card nav a{text-decoration:none;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);padding:3px 0}.card nav a:hover{color:var(--ink)}
 
 /* projects */
-section{padding-top:clamp(88px,10vw,136px)}
-section>h2{font-size:clamp(30px,3.4vw,40px);letter-spacing:-.02em;line-height:1.15}
-.project{padding-top:44px}
-.project+.project{margin-top:clamp(72px,8vw,108px);border-top:1px solid var(--line)}
-.info{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px clamp(32px,5vw,72px);margin-bottom:36px}
-.info h3{font-size:clamp(25px,2.500vw,31px);line-height:1.18;letter-spacing:-.018em}
+section{padding-top:72px}
+section>h2{font:600 14px/1.5 Inter,Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);padding-bottom:10px;border-bottom:1px solid var(--line)}
+.project{padding-top:32px}
+.project+.project{margin-top:56px;border-top:1px solid var(--line)}
+.info{margin-bottom:28px}.head{display:flex;justify-content:space-between;align-items:baseline;gap:4px 24px}.head span{flex:none;font-size:14.5px;color:var(--muted)}
+.info h3{font-size:21px;line-height:1.35}.org{font-size:14.5px;font-style:italic;color:var(--muted);margin-top:4px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 12px}.tags li{background:#e9eef2;color:#2d4356;border-radius:4px;padding:3px 9px;font-size:13px;line-height:1.5}
 .meta{font-size:14.5px;color:var(--muted);margin-top:12px;line-height:1.6}
-.lead{font-size:17px}
+.lead{font-size:16px}
 .points{margin-top:14px;display:grid;gap:9px;font-size:15.5px;color:#3d4043}
 .points li{padding-left:20px;position:relative}
 .points li::before{content:"";position:absolute;left:0;top:.8em;width:9px;height:1px;background:var(--navy)}
-.tools{font-size:14.5px;color:var(--muted);margin-top:18px}
 
 .pair{display:grid;grid-template-columns:minmax(0,1.42fr) minmax(0,1fr);gap:20px}
 .gallery{position:relative}
@@ -78,11 +68,11 @@ figcaption{font-size:14px;line-height:1.45;color:var(--muted);margin-top:12px}
 .trio img,.trio video{aspect-ratio:4/3}.two{grid-template-columns:repeat(2,minmax(0,1fr))}
 .demo{display:grid;grid-template-columns:minmax(0,1.42fr) minmax(0,1fr);gap:24px clamp(28px,4vw,56px);align-items:center;margin-top:64px}
 .demo img,.demo iframe{display:block;width:100%;aspect-ratio:1.8;border:0;border-radius:10px;background:#000}.demo .play span{width:max(68px,14%);height:auto;aspect-ratio:1}
-.demo h4,.drawings h4,.tests h4{font:400 24px/1.25 var(--serif);letter-spacing:-.012em}
+.demo h4,.drawings h4,.tests h4{font:600 19px/1.35 var(--serif)}
 .demo p{font-size:15.5px;color:#3d4043;margin-top:10px}
 .cycle{display:grid;grid-template-columns:3fr 1fr 3fr 1fr;gap:4px;margin-top:24px;font-size:14px;line-height:1.45}
 .cycle span{border-top:6px solid #c3c8cc;padding-top:8px;white-space:nowrap}.cycle span:nth-child(1){border-color:var(--navy)}.cycle span:nth-child(3){border-color:#d9622f}
-.control{margin-top:72px}.control h4{font:400 24px/1.25 var(--serif);letter-spacing:-.012em}
+.control{margin-top:72px}.control h4{font:600 19px/1.35 var(--serif)}
 .control h5{font:600 16px/1.4 Inter,Arial,sans-serif}.control p{font-size:15.5px;color:#3d4043}.control h5+p{margin-top:4px}
 .control .intro{max-width:70ch;margin-top:10px}
 .loop{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:28px 0 12px;font-size:14.5px;line-height:1.45}
@@ -100,47 +90,47 @@ figcaption{font-size:14px;line-height:1.45;color:var(--muted);margin-top:12px}
 .tests dl{margin-top:20px;border-top:1px solid var(--line);font-size:15.5px}
 .tests dl div{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr) 92px;gap:4px 24px;padding:14px 0;border-bottom:1px solid var(--line)}
 .tests dt{font-weight:500}.tests dd{color:#3d4043}.tests dd:last-child{color:var(--muted);text-align:right}
-.buoy{margin-top:64px}.buoy h4{font:400 24px/1.25 var(--serif);letter-spacing:-.012em}.buoy>p{max-width:70ch;color:#3d4043;font-size:15.5px;margin-top:8px}.buoy .trio{margin-top:24px}.buoy img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
-.radio{margin-top:64px}.radio h4{font:400 24px/1.25 var(--serif);letter-spacing:-.012em}.radio>p{max-width:70ch;color:#3d4043;font-size:15.5px;margin-top:8px}
+.buoy{margin-top:64px}.buoy h4{font:600 19px/1.35 var(--serif)}.buoy>p{max-width:70ch;color:#3d4043;font-size:15.5px;margin-top:8px}.buoy .trio{margin-top:24px}.buoy img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
+.radio{margin-top:64px}.radio h4{font:600 19px/1.35 var(--serif)}.radio>p{max-width:70ch;color:#3d4043;font-size:15.5px;margin-top:8px}
 .radio .two{margin-top:28px;display:grid;gap:28px 40px;align-items:start}.radio .panel{height:auto;aspect-ratio:auto;max-height:none}
 .radio table{width:100%;border-collapse:collapse;font-size:15.5px;font-variant-numeric:tabular-nums}.radio th,.radio td{padding:12px 0;border-bottom:1px solid var(--line);text-align:right;font-weight:400}.radio th:first-child{text-align:left}.radio thead th{font-size:14px;color:var(--muted);padding-top:0}.radio tbody th{font-weight:500}.radio tfoot th,.radio tfoot td{font-weight:600;border-bottom:0}
 .flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:auto auto;gap:10px 26px;margin:28px 0 0;font-size:14.5px;line-height:1.45}.flow div{position:relative;background:var(--soft);border-radius:8px;padding:16px;color:#3d4043}.flow b{display:block;font-weight:600;color:var(--ink)}
 .flow .join,.flow .end{grid-row:1/3;display:flex;flex-direction:column;justify-content:center}.flow .join{grid-column:4;background:var(--navy);color:#dfe5ea}.flow .join b{color:#fff}.flow .end{grid-column:5}
 .flow div:not(.end)::after{content:"";position:absolute;right:-17px;top:50%;width:7px;height:7px;margin-top:-4px;border:solid #5f6265;border-width:1.5px 1.5px 0 0;transform:rotate(45deg)}
 .control .again{font-size:14px;color:var(--muted);margin:12px 0}.frames svg{display:block;width:100%;max-width:480px;font:500 14px Inter,Arial,sans-serif}
-.boards{margin-top:64px}.boards h4{font:400 24px/1.25 var(--serif);letter-spacing:-.012em}.boards>p{max-width:70ch;color:#3d4043;font-size:15.5px;margin-top:8px}.boards .two{display:grid;gap:28px 48px;align-items:center;margin-top:28px}.boards .panel{height:auto;aspect-ratio:auto;max-height:none;padding:clamp(12px,2vw,24px)}.boards .panel svg{max-height:640px}
+.boards{margin-top:64px}.boards h4{font:600 19px/1.35 var(--serif)}.boards>p{max-width:70ch;color:#3d4043;font-size:15.5px;margin-top:8px}.boards .two{display:grid;gap:28px 48px;align-items:center;margin-top:28px}.boards .panel{height:auto;aspect-ratio:auto;max-height:none;padding:clamp(12px,2vw,24px)}.boards .panel svg{max-height:640px}
 .boards ol{list-style:none}.boards li{display:grid;grid-template-columns:32px minmax(0,1fr);gap:0 16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15.5px;color:#3d4043}.boards li i{font:600 14px/32px Inter,Arial,sans-serif;width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;text-align:center}.boards li b{display:block;font-weight:600;color:var(--ink)}
 .cross{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;align-items:center;padding-top:22px;font-size:14px;line-height:1.5;color:var(--muted)}.cross svg{width:100%;font:500 15px Inter,Arial,sans-serif}
-.model{margin:0 0 56px}.model h4{font:400 24px/1.25 var(--serif);letter-spacing:-.012em}.model>p{max-width:70ch;color:#3d4043;font-size:15.5px;margin:8px 0 24px}
+.model{margin:0 0 56px}.model h4{font:600 19px/1.35 var(--serif)}.model>p{max-width:70ch;color:#3d4043;font-size:15.5px;margin:8px 0 24px}
 #robot3d{position:relative;height:clamp(300px,46vw,560px);background:var(--soft) url(images/robot-3d.jpg) center/cover no-repeat;border-radius:10px;overflow:hidden}#robot3d.on{background-image:none}#robot3d canvas{display:block;width:100%;height:100%;cursor:grab;touch-action:pan-y;border-radius:10px}#robot3d canvas:active{cursor:grabbing}
 #robot3d span{position:absolute;left:0;top:0;pointer-events:none;visibility:hidden}#robot3d.on span{visibility:visible}#robot3d span b{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;background:#fcfbf9;border-radius:6px;padding:4px 10px;font:500 14px/1.4 Inter,Arial,sans-serif;color:var(--ink)}
 .dials{display:none;grid-template-columns:repeat(2,minmax(0,280px)) 1fr;gap:12px 40px;align-items:end;margin-top:16px;font-size:14px;color:var(--muted)}#robot3d.on+.dials{display:grid}.dials label{display:block;color:var(--ink);font-weight:500}.dials input{display:block;width:100%;height:28px;margin:2px 0 0;accent-color:var(--navy)}.dials p{text-align:right;padding-bottom:4px}
 dialog{margin:auto;width:min(96vw,1800px);max-width:none;max-height:94vh;border:0;border-radius:10px;padding:0;background:#fff;overflow:auto}
 dialog::backdrop{background:rgba(20,28,36,.8)}dialog img{display:block;width:100%;min-width:900px}
 dialog button{position:sticky;top:12px;left:calc(100% - 92px);z-index:1;height:44px;width:80px;margin-bottom:-44px;border:0;border-radius:22px;background:var(--navy);color:#fff;font:500 15px Inter,Arial,sans-serif;cursor:pointer}
-.bench{margin-top:64px}.bench h4{font:400 24px/1.25 var(--serif);letter-spacing:-.012em}.bench>p{color:var(--muted);font-size:15.5px;margin-top:6px}.bench .trio{margin-top:24px}
+.bench{margin-top:64px}.bench h4{font:600 19px/1.35 var(--serif)}.bench>p{color:var(--muted);font-size:15.5px;margin-top:6px}.bench .trio{margin-top:24px}
 .play{display:block;position:relative}
 .play span{position:absolute;inset:0;margin:auto;width:68px;height:68px;border-radius:50%;background:#fcfbf9;color:var(--navy);display:grid;place-items:center;transition:background .2s,color .2s}
 .play:hover span{background:var(--navy);color:#fff}.play svg{width:24px;height:24px;fill:currentColor}
 .trio iframe{display:block;width:100%;aspect-ratio:4/3;border:0;border-radius:10px;background:#000}
 
-.time{background:var(--navy);color:#fff;border-radius:10px;padding:clamp(26px,4vw,52px)}
-.time strong{display:block;font:400 clamp(60px,9vw,116px)/1 var(--serif);letter-spacing:-.045em}
-.time i{display:block;height:2px;background:#fff;margin:clamp(28px,4vw,48px) 0 14px;position:relative}
+.time{background:var(--navy);color:#fff;border-radius:10px;padding:clamp(24px,3.500vw,40px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px clamp(32px,6vw,80px);align-items:center}
+.time strong{font:400 clamp(48px,6vw,76px)/1 var(--serif);letter-spacing:-.035em;white-space:nowrap}
+.time i{display:block;height:2px;background:#fff;margin:6px 0 14px;position:relative}
 .time i::before,.time i::after{content:"";position:absolute;top:-5px;width:12px;height:12px;border-radius:50%;background:#fff}
 .time i::after{right:0;background:#ee7a48}
-.time div{display:flex;justify-content:space-between;font-size:15px}
+.time p{display:flex;justify-content:space-between;font-size:15px}
 
 /* more work + recognition */
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(32px,5vw,72px);margin-top:36px}
-.grid article{border-top:1px solid var(--line);padding:24px 0 36px}
-.grid h3{font-size:22px;line-height:1.25;letter-spacing:-.012em}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(32px,5vw,72px);margin-top:0}
+.grid article{border-bottom:1px solid var(--line);padding:22px 0 24px}
+.grid h3{font-size:18px;line-height:1.4}
 .grid p+p{font-size:15.500px;color:#3d4043;margin-top:10px}
 .grid .meta{margin-top:6px}
 
-footer{background:var(--navy);color:#fff;margin-top:clamp(88px,10vw,136px)}
+footer{background:var(--navy);color:#fff;margin-top:80px}
 footer .wrap{padding-top:clamp(52px,6vw,80px);padding-bottom:clamp(40px,5vw,56px);display:grid;gap:28px}
-footer h2{font-size:clamp(28px,3.600vw,44px);line-height:1.15;letter-spacing:-.02em}
+footer h2{font-size:clamp(23px,2.400vw,30px);line-height:1.25}
 footer a{text-decoration-color:#7d8b99}
 footer .mail{font-size:clamp(17px,2vw,22px);overflow-wrap:anywhere}
 footer ul{display:flex;flex-wrap:wrap;gap:6px 28px;font-size:15px}
@@ -148,48 +138,39 @@ footer li:first-child{margin-right:auto;color:#c3ccd4}
 
 @media(max-width:860px){
 .top{grid-template-columns:minmax(0,1fr)}
-.card{display:grid;grid-template-columns:96px minmax(0,1fr);gap:0 22px;align-items:center}.photo{width:96px;height:96px;font-size:32px;margin:0}.card ul{grid-column:1/-1}
-.figures{grid-template-columns:repeat(2,minmax(0,1fr))}
-.info,.pair,.grid,.collage,.trio,.two,.demo,.step,.versus{grid-template-columns:minmax(0,1fr)}
+.card{order:-1}.card nav{display:none}.top{padding-top:36px;gap:36px}.head{flex-wrap:wrap}.time{grid-template-columns:minmax(0,1fr)}
+.pair,.grid,.collage,.trio,.two,.demo,.step,.versus{grid-template-columns:minmax(0,1fr)}
 .panel{height:auto;aspect-ratio:1/1;max-height:460px;width:100%}.arch .panel{padding:14px 10px}.arch svg{font-size:17px}.arch svg [font-size]{font-size:15px}
 .loop,.symbols{grid-template-columns:repeat(2,minmax(0,1fr))}.eq{font-size:15px}
 #robot3d span b{font-size:12px;padding:2px 7px}.dials{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 20px}.dials p{grid-column:1/-1;text-align:left}.flow{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;gap:26px 10px}.flow div:nth-child(-n+3){grid-column:1}.flow div:nth-child(n+4):nth-child(-n+6){grid-column:2}.flow div:nth-child(1),.flow div:nth-child(4){grid-row:1}.flow div:nth-child(2),.flow div:nth-child(5){grid-row:2}.flow div:nth-child(3),.flow div:nth-child(6){grid-row:3}.flow .join{grid-column:1/3;grid-row:4}.flow .end{grid-column:1/3;grid-row:5}.flow div:not(.end)::after{right:auto;left:50%;top:auto;bottom:-15px;margin:0 0 0 -4px;transform:rotate(135deg)}.tests dl div{grid-template-columns:minmax(0,1fr) auto}.tests dd:nth-child(2){grid-row:2;grid-column:1/-1}
 .tall{grid-row:auto}.tall img{height:auto;flex:none;aspect-ratio:3/5}
 }
-@media(max-width:480px){.symbols{grid-template-columns:minmax(0,1fr)}footer li:first-child{flex:0 0 100%}nav{gap:0 20px}nav a:first-child{flex:0 0 100%}}
+@media(max-width:480px){.symbols{grid-template-columns:minmax(0,1fr)}footer li:first-child{flex:0 0 100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
 <div class="wrap">
-<nav aria-label="Main">
-  <a href="#about">Jackie Wang</a><a href="#projects">Projects</a><a href="#more">More work</a><a href="#recognition">Recognition</a><a href="#contact">Contact</a>
-</nav>
-
 <div class="top" id="about">
   <div class="bio">
-    <h1>Zhaoqi (Jackie) Wang</h1>
-    <p class="role">Electrical Engineer, Robotics</p>
+    <h2>About Me</h2>
     <p>I'm a master's student in Electrical Engineering at the University of Pennsylvania, working in the Sung Robotics Group at the GRASP Lab. I take boards from schematic and layout through fabrication and bring-up, and write the firmware and control that run on them.</p>
-    <p>I'm looking for full-time PCB design, hardware or electrical engineering roles starting in 2027. Outside the lab, I play the flute and dance.</p>
+    <p>I'm looking for full-time PCB design, hardware or electrical engineering roles starting in 2027.</p>
+    <p>Outside the lab, I play the flute and dance.</p>
   </div>
   <aside class="card">
-    <div class="photo"><img src="portrait.jpg" alt="Portrait of Jackie Wang"></div>
-    <p>Philadelphia, PA</p>
+    <img class="photo" src="portrait.jpg" alt="Portrait of Jackie Wang">
+    <h1>Zhaoqi (Jackie) Wang</h1>
+    <p>Electrical Engineer, Robotics</p>
+    <ul class="facts"><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 18s6-5.500 6-10a6 6 0 0 0-12 0c0 4.500 6 10 6 10z"/><circle cx="10" cy="8" r="2.200"/></svg>Philadelphia, PA</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M1.500 8L10 4l8.500 4L10 12zM5 10v4c1.500 1.500 8.500 1.500 10 0v-4M18.500 8v5"/></svg>M.S. student, UPenn</li></ul>
     <ul>
       <li><a class="copy" href="mailto:zhaoqi77@engineering.upenn.edu">zhaoqi77@engineering.upenn.edu</a></li>
       <li><a href="documents/Jackie_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a></li>
       <li><a href="https://www.linkedin.com/in/jackie-wang-z7777777" target="_blank" rel="noopener">LinkedIn</a></li>
     </ul>
+    <nav aria-label="Main"><a href="#about">About</a><a href="#projects">Projects</a><a href="#more">More work</a><a href="#recognition">Recognition</a></nav>
   </aside>
 </div>
-
-<dl class="figures">
-  <div><dt>13 boards</dt><dd>designed for one robot arm</dd></div>
-  <div><dt>410 ms</dt><dd>from fire alarm to suppression</dd></div>
-  <div><dt>70 people</dt><dd>in the student team I founded</dd></div>
-  <div><dt>6 patents</dt><dd>and 4 software copyrights</dd></div>
-</dl>
 
 <main>
 <section id="projects">
@@ -197,8 +178,10 @@ footer li:first-child{margin-right:auto;color:#c3ccd4}
 
 <article class="project">
   <div class="info">
-    <div><h3>Multi-Actuated Tunable Stiffness Arm (MATSA)</h3><p class="meta">Sung Robotics Group, GRASP Lab<br>May 2026 – Present</p></div>
-    <div><p class="lead">A three-layer, tendon-driven soft arm with nine motorized coiled-spring actuators and one center tendon. Every layer has its own controller board.</p>
+    <div class="head"><h3>Multi-Actuated Tunable Stiffness Arm (MATSA)</h3><span>May 2026 – Present</span></div>
+    <p class="org">Sung Robotics Group, GRASP Lab</p>
+    <ul class="tags"><li>Altium Designer</li><li>SAMD21</li><li>MCP251863</li><li>DRV8874</li><li>OptiTrack</li></ul>
+    <p class="lead">A three-layer, tendon-driven soft arm with nine motorized coiled-spring actuators and one center tendon. Every layer has its own controller board.</p>
     <ul class="points">
       <li>Took an inherited schematic through redesign, four-layer layout and fabrication, leading 13 boards: 3 central controllers and 10 motor drivers.</li>
       <li>Wrote the CAN FD communication firmware in C, and drove motors forward, reverse and stop over the physical bus with zero missed frames in testing.</li>
@@ -206,7 +189,6 @@ footer li:first-child{margin-right:auto;color:#c3ccd4}
       <li>Developed an energy-minimizing controller that accounts for gravity and uses OptiTrack feedback.</li>
       <li>Now comparing whole-arm control on the host with distributed control on each layer's board, for a first-author RA-L manuscript.</li>
     </ul>
-    <p class="tools">Altium Designer, SAMD21, MCP251863, DRV8874, OptiTrack</p></div>
   </div>
 
   <div class="collage">
@@ -298,14 +280,15 @@ c-10,0,-16.667,5,-20,15z M410 15 H367 v585 v600 v585 h43z"/></svg></span></span>
 
 <article class="project">
   <div class="info">
-    <div><h3>Underwater Robot: 3D Navigation</h3><p class="meta">Master's thesis, Sung Robotics Group, GRASP Lab<br>2026 – Present</p></div>
-    <div><p class="lead">My thesis takes a jet-propelled soft robot from steering in two dimensions to navigating in three. It builds on the platform from <a href="https://dongshengc.github.io/" target="_blank" rel="noopener">Dongsheng Chen</a>'s 2026 PhD dissertation and the buoyancy unit from Manasi Shrekhar's 2026 master's thesis.</p>
+    <div class="head"><h3>Underwater Robot: 3D Navigation</h3><span>2026 – Present</span></div>
+    <p class="org">Master's thesis, Sung Robotics Group, GRASP Lab</p>
+    <ul class="tags"><li>Dynamics modeling</li><li>Simulation</li><li>Wireless communication</li><li>PCB design</li></ul>
+    <p class="lead">My thesis takes a jet-propelled soft robot from steering in two dimensions to navigating in three. It builds on the platform from <a href="https://dongshengc.github.io/" target="_blank" rel="noopener">Dongsheng Chen</a>'s 2026 PhD dissertation and the buoyancy unit from Manasi Shrekhar's 2026 master's thesis.</p>
     <ul class="points">
       <li>Derived a six-degree-of-freedom model covering jet propulsion, a steerable nozzle, buoyancy and drag. The simulation built on it is in progress.</li>
       <li>Tested an underwater link between five off-the-shelf radios, with polling, timeouts and automatic retransmission, to choose how the robot's modules should communicate.</li>
       <li>Next, in spring 2027: four stacked PCBs shaped to fit the robot's tube, then 3D control and tests in water.</li>
     </ul>
-    <p class="tools">Dynamics modeling, simulation, wireless communication, PCB design</p></div>
   </div>
   <div class="model">
     <h4>The planned robot</h4>
@@ -415,11 +398,13 @@ M347 1759 V0 H263 V1759 v600 v1759 h84z"/></svg></span></span></span><span class
 </article>
 
 <article class="project">
-  <div class="info" style="margin-bottom:0;align-items:center">
-    <div><h3>Electric-Vehicle Fire Safety System</h3><p class="meta">Research intern, University of Emergency Management<br>Jul 2022 – Mar 2025</p>
-    <p style="margin-top:18px">An STM32 system that detects a fire from several sensors and triggers suppression, with cloud telemetry and Android control. Two patents granted.</p></div>
-    <div class="time"><strong>410 ms</strong><i></i><div><span>Alarm</span><span>Suppression</span></div></div>
+  <div class="info">
+    <div class="head"><h3>Electric-Vehicle Fire Safety System</h3><span>Jul 2022 – Mar 2025</span></div>
+    <p class="org">Research intern, University of Emergency Management</p>
+    <ul class="tags"><li>STM32</li><li>Sensors</li><li>Cloud telemetry</li><li>Android</li></ul>
+    <p class="lead">An STM32 system that detects a fire from several sensors and triggers suppression, with cloud telemetry and Android control. Two patents granted.</p>
   </div>
+  <div class="time"><strong>410 ms</strong><div><i></i><p><span>Alarm</span><span>Suppression</span></p></div></div>
 </article>
 </section>
 
@@ -440,6 +425,7 @@ M347 1759 V0 H263 V1759 v600 v1759 h84z"/></svg></span></span></span><span class
   <article><h3>B.Eng. in Emergency Technology and Management</h3><p class="meta">University of Emergency Management, China, May 2025</p></article>
   <article><h3>IEEE RA-L manuscript</h3><p class="meta">First author, in preparation. Whole-arm versus distributed control of a tunable-stiffness soft arm</p></article>
   <article><h3>National Scholarship, China</h3><p class="meta">Top 1%</p></article>
+  <article><h3>Patents and software</h3><p class="meta">Six Chinese utility-model patents and four software copyrights</p></article>
 </div>
 </section>
 </main>
